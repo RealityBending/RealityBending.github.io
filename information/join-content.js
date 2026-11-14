@@ -361,6 +361,20 @@ export const JOIN_CONTENT = Object.freeze({
                     title: "Opportunities",
                     items: [
                         {
+                            name: "SEDarc (ESRC) postdoctoral fellowships",
+                            featured: "Open now for October 2027 start",
+                            tags: ["UK"],
+                            meta: "Starts 1 October 2027 · expression of interest by 15 January 2027",
+                            blurb: `The ESRC's fellowship for people coming straight out of a social-science PhD, run at Sussex through SEDarc. Nine months of salary (or 18 part-time), plus £10k for training, travel, conferences and impact work. It is a consolidation year rather than a new project: no new research allowed, but time to publish your thesis, do impact and engagement work, and write the grant that comes next. The activities have to fit one of the SEDarc themes, and your primary mentor must be in a Sussex social-science department, which Psychology is.
+
+                            You need a PhD from a UK university, a viva passed with minor or no corrections by 24 March 2027 (and less than 12 months of full-time postdoc experience since it), and the degree awarded by 1 October 2027. **You submit an expression of interest and a CV on the SEDarc portal by 15 January 2027**; Sussex shortlists three by early February for the full application in March. Write to me well before Christmas.`,
+                            highlights: ["9 months salary", "+ £10k for costs", "Publish & build on your PhD"],
+                            links: [
+                                { label: "The competition", href: "https://www.sedarc.ac.uk/postdoctoral-fellowship-competition/" },
+                                { label: "ESRC scheme", href: "https://www.ukri.org/opportunity/esrc-postdoctoral-fellowships/" },
+                            ],
+                        },
+                        {
                             name: "Marie Skłodowska-Curie postdoctoral fellowships (MSCA)",
                             tags: ["Open to all"],
                             links: [
