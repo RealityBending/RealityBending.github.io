@@ -628,8 +628,17 @@
 
 /* ── The article inside the reader ── */
 
+/* `minmax(0, 1fr)`, here and on .news-prose and its figures, and not the
+   implicit `auto` track: an auto track is never narrower than its widest
+   item's min-content, so one thing in a post that cannot shrink — an image with
+   a fixed max-width, a long URL — widened the column for the hero, the title
+   and every paragraph with it. On a phone the whole article then sat 544px wide
+   in a 360px panel and had to be dragged sideways to be read. With a zero
+   minimum the column is the panel's width whatever is in it, and anything too
+   wide overflows on its own. */
 .news-article {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.3rem;
     justify-items: stretch;
 }
@@ -829,6 +838,8 @@
    without every element needing a margin rule and a first-child reset. */
 .news-prose {
     display: grid;
+    /* See .news-article: the column never grows to fit its content. */
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.1rem;
     width: min(100%, 40rem);
     margin: 0 auto;
@@ -1009,9 +1020,14 @@
    to know anything about the layout around it.
 
    A bare <img> that a post did not wrap in a <figure> gets the same treatment,
-   so neither form has to be remembered. */
+   so neither form has to be remembered.
+
+   An inline `max-width` replaces the `100%` below rather than adding to it, so
+   a length (`34rem`) would let the image be wider than a phone. news.js
+   rewrites every inline one to `min(<theirs>, 100%)` — see finishContent. */
 .news-prose figure {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 0.5rem;
     justify-items: center;
     width: 100%;

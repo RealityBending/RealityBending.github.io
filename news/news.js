@@ -168,8 +168,8 @@ import { element as el } from "../shared/dom.js"
      * post carries no class names.
      */
 
-    /* Two passes over what the post wrote, both of which exist so the author
-       does not have to think about them. */
+    /* Two passes over what the post wrote, over its images and its links, both
+       of which exist so the author does not have to think about them. */
     function finishContent(prose, base) {
         // Images name a plain file in the post's own folder ("mint.jpg"), and
         // the page is served from the site root. Anything absolute or off-site
@@ -182,6 +182,15 @@ import { element as el } from "../shared/dom.js"
             // A post's figures are below the fold of a panel that has only just
             // opened, and one of them is a 700KB GIF.
             if (!img.hasAttribute("loading")) img.loading = "lazy"
+            // `style="max-width: 34rem"` narrows a picture on a desktop and,
+            // because an inline max-width replaces the stylesheet's `100%`
+            // instead of adding to it, makes it 544px wide on a 360px phone —
+            // which dragged the whole article out to that width with it. So
+            // the author's cap is kept and the column's is put back beside it.
+            // A percentage is already within the column; wrapping it is a
+            // no-op, so nothing here has to tell the two apart.
+            const cap = img.style.maxWidth
+            if (cap && cap !== "none") img.style.maxWidth = "min(" + cap + ", 100%)"
         })
 
         // Every off-site link opens in a new tab, with the opener closed off.

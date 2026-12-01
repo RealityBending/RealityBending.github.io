@@ -72,12 +72,19 @@ joins it and never looks at where the joins were. Both forms are in the repo:
 the other two are lists.
 
 A post carries **no class names**. `css/13-news.css` dresses the elements
-themselves under `.news-prose`, and `news.js` does the two things an author
+themselves under `.news-prose`, and `news.js` does the three things an author
 would otherwise have to remember on every post:
 
 - `<img src="mint.jpg">` names a file in the post's own folder and is re-based
   against it, and gets `loading="lazy"` — a post's figures are below the fold
   of a panel that has just opened, and one of them is a 700 KB GIF.
+- `<img style="max-width: 34rem">` becomes `max-width: min(34rem, 100%)`. An
+  inline `max-width` *replaces* the stylesheet's `100%`, so a length that
+  narrows a picture on a desktop made it wider than a phone — and, because the
+  article's grid columns were `auto`, every paragraph, the title and the hero
+  went out to 544px with it and the post had to be dragged sideways to be read.
+  Two posts shipped like that. The columns are `minmax(0, 1fr)` now as well, so
+  whatever a post contains, the text stays the width of the panel.
 - every off-site `<a>` gets `target="_blank"`, `rel="noreferrer noopener"` and
   the `.news-link` class.
 
@@ -98,9 +105,9 @@ going to work there.
 never run). That puts X's script and cookies on every reader of the post, and
 it renders unreliably for logged-out readers, falling back to a bare link. A
 picture in the post's folder works on the generated page, without JavaScript,
-and after the original is deleted. It is an ordinary `<figure>` narrowed with
-`style="max-width: 34rem"` (the embed's own 550px), with a figcaption linking
-to the original. `2026-golden-age-experimental-psychology/lemire-tweet.png` is
+and after the original is deleted. It is an ordinary `<figure>` whose `<img>`
+is narrowed with `style="max-width: 34rem"` (the embed's own 550px), with a
+figcaption linking to the original. `2026-golden-age-experimental-psychology/lemire-tweet.png` is
 the first; how it was captured is in [assets.md](assets.md).
 
 ### Porting a post from the old Hugo site
