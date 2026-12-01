@@ -22,6 +22,12 @@
 img/Intro.mp4
 news/*/featured_poster.png
 
+# Typefaces a hero script renders with. Only their pixels reach the site, and
+# a font file is somebody else's to distribute, so they stay local like the
+# _full sources above. Named, not globbed: see the rule in AGENTS.md.
+news/2026-golden-age-experimental-psychology/PoiretOne-Regular.ttf
+news/2026-golden-age-experimental-psychology/Limelight-Regular.ttf
+
 # ── Local noise ──
 __pycache__/
 .DS_Store

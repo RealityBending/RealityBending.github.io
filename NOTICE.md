@@ -30,6 +30,14 @@ someone else. That includes at least:
   manuscript "photographs" from Ray Girvan's *The Mandelbrot Monk* (1999),
   reproduced to illustrate the post about that article. Its `meme.webp` is
   the Scooby-Doo unmasking meme, a frame of a Hanna-Barbera cartoon.
+- `news/2026-golden-age-experimental-psychology/featured.gif` and
+  `wundt.jpg` — historical photographs of Wundt's, Binet's and Pavlov's
+  laboratories (Pavlov's by Karl Bulla, 1912–13), public domain as far as we
+  know, included as illustration. The hero's title is set in Poiret One (SIL
+  Open Font Licence); the font itself is not in the repository. Its
+  `lemire-tweet.png` is a screenshot of Daniel Lemire's post on X, his chart
+  and profile picture included, reproduced with a link to the original to
+  illustrate the post that discusses it.
 - Photographs of lab members and lab events.
 
 If you want to reuse any of that, the licence you need is theirs, not this one.

@@ -93,6 +93,16 @@ leaves a gap the width of the column. A picture that wants a caption is a
 full-width `<figure>` in the column — the caption is why the float was never
 going to work there.
 
+**A tweet goes in as a screenshot, not as X's embed.** The embed needs
+`widgets.js`, which `news.js` would have to load itself (scripts in `innerHTML`
+never run). That puts X's script and cookies on every reader of the post, and
+it renders unreliably for logged-out readers, falling back to a bare link. A
+picture in the post's folder works on the generated page, without JavaScript,
+and after the original is deleted. It is an ordinary `<figure>` narrowed with
+`style="max-width: 34rem"` (the embed's own 550px), with a figcaption linking
+to the original. `2026-golden-age-experimental-psychology/lemire-tweet.png` is
+the first; how it was captured is in [assets.md](assets.md).
+
 ### Porting a post from the old Hugo site
 
 Fifteen came across from `content/post/` in one pass, and five things about it

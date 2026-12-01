@@ -6,7 +6,7 @@
     },
     {
       "name": "Thoughts",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Methods",
@@ -26,6 +26,27 @@
     }
   ],
   "posts": [
+    {
+      "slug": "2026-golden-age-experimental-psychology",
+      "title": "The New Golden Age of Experimental Psychology?",
+      "subtitle": "When writing a paper costs nothing, a good experiment is worth more than ever.",
+      "date": "2026-12-01",
+      "summary": "AI has made writing papers cheap, and journals are drowning in them. What it cannot make cheap is good data: elegant, tightly controlled experiments, run by careful humans. Psychology training may need to catch up.",
+      "authors": [
+        {
+          "name": "Dominique Makowski",
+          "folder": "dominique-makowski",
+          "avatar": "people/dominique-makowski/avatar.jpg"
+        }
+      ],
+      "category": "Thoughts",
+      "featured": false,
+      "image": "news/2026-golden-age-experimental-psychology/featured.gif",
+      "file": "news/2026-golden-age-experimental-psychology/post.json",
+      "base": "news/2026-golden-age-experimental-psychology/",
+      "words": 951,
+      "minutes": 4
+    },
     {
       "slug": "2026-facets-of-reality",
       "title": "Facets of Reality 💎",
