@@ -31,18 +31,8 @@
       "title": "🏆 Our HRV tutorial is a Popular Preprint of the Decade",
       "subtitle": "",
       "date": "2026-12-08",
-      "summary": "Our review and tutorial on heart rate variability ranked among the ten most-voted Social Sciences preprints of Preprints.org's first decade.",
+      "summary": "Our review and tutorial on heart rate variability was selected as one of the 10 Social Sciences preprints of Preprints.org's first decade.",
       "authors": [
-        {
-          "name": "Tam Pham",
-          "folder": "tam-pham",
-          "avatar": "people/tam-pham/avatar.jpg"
-        },
-        {
-          "name": "Zen J. Lau",
-          "folder": "zen-juen",
-          "avatar": "people/zen-juen/avatar.jpg"
-        },
         {
           "name": "Dominique Makowski",
           "folder": "dominique-makowski",
@@ -54,7 +44,7 @@
       "image": "news/2026-popular-preprint-of-the-decade/featured.jpg",
       "file": "news/2026-popular-preprint-of-the-decade/post.json",
       "base": "news/2026-popular-preprint-of-the-decade/",
-      "words": 181,
+      "words": 175,
       "minutes": 1
     },
     {
