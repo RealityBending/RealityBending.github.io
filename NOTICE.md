@@ -38,6 +38,16 @@ someone else. That includes at least:
   `lemire-tweet.png` is a screenshot of Daniel Lemire's post on X, his chart
   and profile picture included, reproduced with a link to the original to
   illustrate the post that discusses it.
+- `news/2026-bna-festive-symposium/lineup.webp` — the programme of the
+  symposium that post reports, set by us from the British Neuroscience
+  Association's printed agenda. The seven speakers' portraits are from the
+  BNA's own speakers page. Theirs, and reproduced to illustrate the event.
+- `news/2026-bna-festive-symposium/slide_paradox.webp` and
+  `slide_potentiality.webp` — two slides of the talk that post summarises,
+  shown as they were projected. The first, animated, plays three clips of a
+  few seconds each from Disney's *The Lion King* (1994), the second carries a
+  frame of *The Lord of the Rings: The Return of the King* (2003), each
+  reproduced to illustrate the argument it was used for.
 - Photographs of lab members and lab events.
 
 If you want to reuse any of that, the licence you need is theirs, not this one.

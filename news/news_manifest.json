@@ -14,7 +14,7 @@
     },
     {
       "name": "Lab",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Awards",
@@ -26,6 +26,27 @@
     }
   ],
   "posts": [
+    {
+      "slug": "2026-bna-festive-symposium",
+      "title": "When Reality Bends: Closing the BNA Festive Symposium",
+      "subtitle": "A summary of my talk on beliefs about reality, fiction, AI-generated content and visual illusions, at the British Neuroscience Association's end-of-year symposium in London.",
+      "date": "2026-12-09",
+      "summary": "I was invited to give a talk at the BNA Festive Symposium 2026 on 'The Brain's Construction of Reality'. Here is a summary.",
+      "authors": [
+        {
+          "name": "Dominique Makowski",
+          "folder": "dominique-makowski",
+          "avatar": "people/dominique-makowski/avatar.jpg"
+        }
+      ],
+      "category": "Lab",
+      "featured": false,
+      "image": "news/2026-bna-festive-symposium/featured.gif",
+      "file": "news/2026-bna-festive-symposium/post.json",
+      "base": "news/2026-bna-festive-symposium/",
+      "words": 2113,
+      "minutes": 10
+    },
     {
       "slug": "2026-popular-preprint-of-the-decade",
       "title": "🏆 Our HRV tutorial is a Popular Preprint of the Decade",
