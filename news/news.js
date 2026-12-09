@@ -349,6 +349,9 @@ import { element as el } from "../shared/dom.js"
             const img = el("img")
             img.src = post.image
             img.alt = ""
+            // Which part of the picture the hero's crop keeps (post.json's
+            // image_position); the stylesheet's centre otherwise
+            if (post.image_position) img.style.objectPosition = post.image_position
             hero.appendChild(img)
             article.appendChild(hero)
         }

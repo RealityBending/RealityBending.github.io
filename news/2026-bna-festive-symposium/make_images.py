@@ -151,11 +151,29 @@ def _priors_times():
 # `phase-*` keyframes in the deck's style.css: hard cuts, 8 to 48 ms apart).
 # Each state between two cuts is one frame, held as long as the deck holds
 # it, so the GIF is the animation and not a recording of it. HERO is the
-# GIF's size; the slide takes HERO_SLIDE of it, centred on a plate of its own
-# edge black, because its logos sit on the bottom edge and the reader's hero
-# keeps only the middle ~77% of the height.
+# GIF's size.
+#
+# The slide is zoomed in, not shrunk onto a plate (2026-12-09, at Dominique's
+# request: at 75% on a plate, the card showed a wide black margin all round).
+# The BNA logo reaches 94.6% of the slide's width, so the slide, centred
+# across, can grow to HERO_ZOOM of the frame before it nears the right edge.
+# The logo row sits at the very bottom of the slide (its lowest edge HERO_LOGOS
+# of the slide's height), and the slide is placed so that edge lands at
+# HERO_LOGOS_AT of the frame: close to the bottom, because the card shows the
+# whole frame and Dominique asked for little space under the logos.
+#
+# That only works with the post's "image_position": "center bottom". The
+# reader's hero shows 77.4% of the height at full width, the middle by
+# default (11.3% to 88.7%, measured), which would cut through logos this low;
+# anchored to the bottom it shows 22.6% to 100%, and the title's top, at
+# HERO_LOGOS_AT - (0.974 - 0.320) * HERO_ZOOM = 26%, is inside it. Move either
+# and check both. The top of the slide, the dotted circle above the title, is
+# what the frame crops; the strip under the slide's own bottom edge is
+# HERO_PLATE, the slide's edge black, so it does not show.
 HERO = (1120, 630)
-HERO_SLIDE = 0.75
+HERO_ZOOM = 1.05
+HERO_LOGOS = 0.974
+HERO_LOGOS_AT = 0.95
 HERO_PLATE = (5, 5, 7)
 HERO_COLOURS = 96
 HERO_MIN = 20  # ms: browsers play a GIF frame shorter than this at 100 ms
@@ -361,7 +379,8 @@ def hero():
     if not sync_playwright:
         return []
     server, url = _serve_deck()
-    slide = (round(HERO[0] * HERO_SLIDE), round(HERO[1] * HERO_SLIDE))
+    slide = (round(HERO[0] * HERO_ZOOM), round(HERO[1] * HERO_ZOOM))
+    at = ((HERO[0] - slide[0]) // 2, round(HERO[1] * (HERO_LOGOS_AT - HERO_LOGOS * HERO_ZOOM)))
     shots = []
     try:
         with sync_playwright() as p:
@@ -391,7 +410,7 @@ def hero():
     for shot, ms in states:
         im = Image.open(io.BytesIO(shot)).convert("RGB").resize(slide, Image.LANCZOS)
         plate = Image.new("RGB", HERO, HERO_PLATE)
-        plate.paste(im, ((HERO[0] - slide[0]) // 2, (HERO[1] - slide[1]) // 2))
+        plate.paste(im, at)  # off the frame at the top and both sides: cropped
         frames.append(plate)
         delays.append(max(HERO_MIN, round(ms / 10) * 10))
 

@@ -54,6 +54,17 @@ that row. It was a tab of its own until it became one; see "The index" below.
 `image` names the hero if it is not called `featured.*`; the manifest reports
 the resolved path as `image`, so `featured` can mean the flag and nothing else.
 
+`image_position` is a CSS `object-position` for the reader's hero, and the
+manifest carries it only for a post that sets it. The hero is the picture's
+own ratio under a `max-height: 22rem`, so at the full panel a 16:9 picture
+keeps only the middle 77.4% of its height (see the card notes below); a post
+whose picture has something it needs near an edge can anchor the crop there
+instead. `2026-bna-festive-symposium` is the first: `"center bottom"`, so
+that its hero's logos can sit low in the frame, where the card shows them
+with little space under, and the reader still shows them whole. Only the
+reader's hero reads it; the card shows the whole 16:9 frame anyway, and the
+generated page's fallback hero is not cropped.
+
 `content` is **HTML**, and it goes in through `innerHTML`. That is the
 format's one real decision, and it is the same one the People section already
 made — `summary` and `details` in `people_manifest.json` are raw HTML rendered

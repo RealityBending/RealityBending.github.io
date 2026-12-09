@@ -28,6 +28,10 @@ post.json:
                                                  Featured tab
       "image":    "featured.jpg",                optional; `featured.*` in the
                                                  folder is found without it
+      "image_position": "center bottom",         optional, CSS object-position
+                                                 for the reader's hero, which
+                                                 crops a 16:9 picture to its
+                                                 middle ~77% otherwise
       "draft":    true,                          optional, keeps it unpublished
       "content":  "<p>…</p>"                     the post itself, as HTML
     }
@@ -291,6 +295,7 @@ def load_posts(people: dict) -> list[dict]:
             warn(entry.name, "no content")
 
         words = count_words(html)
+        position = clean_string(data.get("image_position"))
         posts.append(
             {
                 "slug": entry.name,
@@ -308,6 +313,8 @@ def load_posts(people: dict) -> list[dict]:
                 "base": entry.relative_to(ROOT).as_posix() + "/",
                 "words": words,
                 "minutes": max(1, round(words / WORDS_PER_MINUTE)),
+                # only where a post sets it, so the other entries do not change
+                **({"image_position": position} if position else {}),
             }
         )
 

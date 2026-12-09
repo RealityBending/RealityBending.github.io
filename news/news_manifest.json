@@ -45,7 +45,8 @@
       "file": "news/2026-bna-festive-symposium/post.json",
       "base": "news/2026-bna-festive-symposium/",
       "words": 2043,
-      "minutes": 9
+      "minutes": 9,
+      "image_position": "center bottom"
     },
     {
       "slug": "2026-popular-preprint-of-the-decade",
