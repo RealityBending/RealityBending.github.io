@@ -1,6 +1,62 @@
 {
   "memories": [
     {
+      "file": "memories/img/2026_BNA.jpg",
+      "filename": "2026_BNA.jpg",
+      "slug": "2026-bna",
+      "title": "When Reality Bends (BNA Festive Symposium 2026)",
+      "caption": "Dom's closing talk at the British Neuroscience Association's Festive Symposium in London, and in between, the speakers' panel on what altered states can teach us about the healthy brain",
+      "year": 2026,
+      "month": 12,
+      "people": [
+        "dominique-makowski"
+      ],
+      "tags": [],
+      "people_names": [
+        "Dominique Makowski"
+      ]
+    },
+    {
+      "file": "memories/img/2026_BNA_drinks.jpg",
+      "filename": "2026_BNA_drinks.jpg",
+      "slug": "2026-bna-drinks",
+      "title": "Post-BNA Drinks",
+      "caption": "Drinks at the Shipwrights Arms after the BNA Festive Symposium in London",
+      "year": 2026,
+      "month": 12,
+      "people": [
+        "asel-tohlukov",
+        "cathy-croome",
+        "dominique-makowski",
+        "ana-neves",
+        "ada-erdem"
+      ],
+      "tags": [],
+      "people_names": [
+        "Asel Tohlukov",
+        "Cathy Croome",
+        "Dominique Makowski",
+        "Ana Neves",
+        "Ada Erdem"
+      ]
+    },
+    {
+      "file": "memories/img/2026_ChristmasParty.jpg",
+      "filename": "2026_ChristmasParty.jpg",
+      "slug": "2026-christmasparty",
+      "title": "Christmas Party",
+      "caption": "Theodoros Karapanagiotidis on the decks, with Sian Panton, Ana Neves, Clara Wakonigg Alonso and Max Lovell",
+      "year": 2026,
+      "month": 12,
+      "people": [
+        "ana-neves"
+      ],
+      "tags": [],
+      "people_names": [
+        "Ana Neves"
+      ]
+    },
+    {
       "file": "memories/img/2026_labdinner.jpg",
       "filename": "2026_labdinner.jpg",
       "slug": "2026-labdinner",
