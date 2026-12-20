@@ -1,0 +1,20 @@
+{
+  "doi": "10.31234/osf.io/23zbg",
+  "title": "Are psychedelic users less susceptible to visual illusions? Evidence from the Illusion Game",
+  "year": 2026,
+  "journal": "",
+  "type": "Preprint",
+  "authors": "Makowski, D., Sperduti, M., Collins, O., Daudé, L., Zogheib, J., Kervadec, E., Roméo, B., Piolino, P., & Fauvel, B.",
+  "is_preprint": true,
+  "abstract": "Classic psychedelics are thought to relax prior expectations, which should weaken visual illusions. Evidence is scarce, especially outside the acute state, and error rates, the usual measure of illusion sensitivity, also depend on overall performance. We tested 118 adults, of whom 44 had never used a classic psychedelic, 39 had used one within the last 30 days (the \"afterglow\" period) and 35 longer ago. They completed the Illusion Game, a response-time task of judging which of two targets is larger while the strength of an illusion (Ebbinghaus, Müller-Lyer, vertical-horizontal) varies independently of the real difference between them. A hierarchical drift diffusion model was fitted to every choice and response time. Both user groups set wider decision boundaries than naïve participants, gathering more evidence before responding, and made fewer errors. We then computed an index of illusion sensitivity independent of overall accuracy: the effect of illusion strength on performance relative to that of the real difference. This index was 22% lower in users on average, equally in recent and past users, and unrelated to age, language, student status, psychological flexibility, distress or the intensity of the last experience. It correlated moderately across illusions, less than general performance did. Psychedelic users appeared somewhat less sensitive to illusions, as relaxed priors would predict, but the absence of a clear link with use recency limits interpretative confidence and generalizability.",
+  "keywords": [
+    "Visual Illusions",
+    "Computational Models",
+    "Reaction Times"
+  ],
+  "summary": "Psychedelics are thought to loosen the brain's prior expectations, which should make visual illusions weaker. In 118 adults playing the Illusion Game, with every choice and response time modelled by a hierarchical drift diffusion model, people who had used a classic psychedelic were about 22% less sensitive to illusions than those who never had, once overall accuracy was accounted for. Recent and past users did not differ, which limits how confidently the difference can be put down to the drugs themselves.",
+  "pdf": null,
+  "citations": 0,
+  "featured": null,
+  "folder": "2026_ArePsychedelicUsersLess"
+}

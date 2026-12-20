@@ -139,8 +139,8 @@ export const CREATIONS_TAB = Object.freeze({
                     type: "Questionnaire",
                     logo: "research/img/logo-mint.png",
                     line: "The best interoception questionnaire.",
-                    href: "https://doi.org/10.31234/osf.io/8qrht_v1",
-                    linkLabel: "Preprint",
+                    href: "https://doi.org/10.1177/10731911261512811",
+                    linkLabel: "Paper",
                 },
                 {
                     name: "The LIE Scale",

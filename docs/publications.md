@@ -9,7 +9,8 @@ The ORCID/CrossRef pipeline, the manifest's fields and their traps, the cards, t
 keyword dropdown, a sort bar, the shared pager, and a cite modal on `<body>`.
 
 **The list is the whole ORCID profile plus `EXTRA_DOIS`, minus `OMIT_DOIS` —
-63 entries, 9 of them preprints, 54 with a figure, 52 with a PDF.**
+69 entries, 13 of them preprints, 56 with a figure, 61 with a PDF** (December
+2026; the counts further down were taken at 63 and are left as measured).
 
 ### One work, one entry
 
@@ -128,13 +129,17 @@ wrap, so a fifth link field needs the layout looked at before it is added.
   fetched. Authors and venue come from the Sussex figshare deposit
   (`sussex.figshare.com/articles/chapter/…/23737158`), whose public API answers
   where the web page returns 403. It has no citation count for the same reason.
-- `2025_TooBeautifulToBeFake`, `2024_TheHeartCanLie` and
-  `2023_NovelVisualIllusionParadigm` — `spotify`, a podcast episode discussing
-  the paper. Store the **bare episode URL**: Spotify's share button appends a
-  `?si=` token that identifies the account that shared it, and that does not
-  belong in a committed public link. Each of these three also has a matching
-  `.mp3` in its folder, carried over from the old Hugo site, which nothing on
-  the new site references yet.
+- `2026_Mint`, `2026_ChoosingInformativePriors`, `2025_TooBeautifulToBeFake`,
+  `2024_TheHeartCanLie` and `2023_NovelVisualIllusionParadigm` — `spotify`, a
+  podcast episode discussing the paper, all on the lab's Spotify show *Reality
+  Bending Lab - Research Explained* and titled "<a plain-language question>
+  (Author et al., Year)". Store the **bare episode URL**: Spotify's share
+  button appends a `?si=` token that identifies the account that shared it,
+  and that does not belong in a committed public link — one had slipped in
+  with it and was stripped by hand. The three older ones also have a matching
+  `.mp3` in their folder, carried over from the old Hugo site, which nothing
+  on the new site references; a new episode needs only the URL. How the audio
+  itself is made is not recorded here.
 
 ## The publication panel
 

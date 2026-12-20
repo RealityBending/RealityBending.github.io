@@ -216,7 +216,7 @@ SLUG_OVERRIDES: dict[str, str] = {
     "2026_ChoosingInformativePriorsIn": "2026_ChoosingInformativePriors",
     "2026_ThisIsNotThe": "2026_ExGauss",
     "2026_TheCogmodRPackage": "2026_cogmod",
-    "2025_TheMintScaleA": "2025_Mint",
+    "2026_TheMintScaleA": "2026_Mint",
     "2025_SequentialsamplingmodelsjlSimulatingAndEvaluating": "2025_Sequentialsamplingmodels",
     "2025_ModelbasedAnRPackage": "2025_Modelbased",
     "2024_TheBeautyAndThe": "2024_TheBeautyAndTheSelf",

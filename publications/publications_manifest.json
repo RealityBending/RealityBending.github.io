@@ -1,6 +1,25 @@
 {
   "publications": [
     {
+      "doi": "10.31234/osf.io/23zbg",
+      "title": "Are psychedelic users less susceptible to visual illusions? Evidence from the Illusion Game",
+      "year": 2026,
+      "journal": "",
+      "type": "Preprint",
+      "authors": "Makowski, D., Sperduti, M., Collins, O., Daudé, L., Zogheib, J., Kervadec, E., Roméo, B., Piolino, P., & Fauvel, B.",
+      "is_preprint": true,
+      "keywords": [
+        "Visual Illusions",
+        "Computational Models",
+        "Reaction Times"
+      ],
+      "summary": "Psychedelics are thought to loosen the brain's prior expectations, which should make visual illusions weaker. In 118 adults playing the Illusion Game, with every choice and response time modelled by a hierarchical drift diffusion model, people who had used a classic psychedelic were about 22% less sensitive to illusions than those who never had, once overall accuracy was accounted for. Recent and past users did not differ, which limits how confidently the difference can be put down to the drugs themselves.",
+      "pdf": null,
+      "citations": 0,
+      "featured": null,
+      "folder": "2026_ArePsychedelicUsersLess"
+    },
+    {
       "doi": "10.1080/13803395.2026.2633236",
       "title": "Attention and physiological responses to task-irrelevant sounds in misophonia",
       "year": 2026,
@@ -14,7 +33,7 @@
         "Attention",
         "Psychophysiology"
       ],
-      "citations": 0,
+      "citations": 1,
       "featured": "publications/2026_MisophoniaAttention/featured.jpg",
       "folder": "2026_MisophoniaAttention",
       "summary": "Misophonia is defined by an intolerance of particular everyday sounds. This study measures attention and physiological response to sounds irrelevant to the task at hand, asking whether what differs in misophonia is what gets attended or how the body responds to it."
@@ -28,12 +47,12 @@
       "authors": "Lüdecke, D., Makowski, A. C., Klein, J., Ben-Shachar, M. S., & Makowski, D.",
       "is_preprint": false,
       "pdf": "publications/2026_ChoosingInformativePriors/2026_ChoosingInformativePriors.pdf",
-      "spotify": "https://open.spotify.com/episode/4ry1znf0AX4T0fZK8roSaz?si=i_nuchfsQv6h5tuZUfqwnQ",
+      "spotify": "https://open.spotify.com/episode/4ry1znf0AX4T0fZK8roSaz",
       "keywords": [
         "Bayesian Statistics",
         "Statistical Methods"
       ],
-      "citations": 2,
+      "citations": 4,
       "featured": "publications/2026_ChoosingInformativePriors/featured.webp",
       "folder": "2026_ChoosingInformativePriors",
       "summary": "Bayesian regression is at its most useful when samples are small, which is exactly when the prior matters most and researchers are least sure how to set one. A simulation study maps how prior location and scale move the posterior at different sample sizes, and a case-control example (N=526) shows a frequentist odds ratio of 8.87 with an interval running to 165 becoming a stable 4.01 under a literature-based prior."
@@ -76,6 +95,60 @@
       "github": "https://github.com/RealityBending/InteroceptionIAS"
     },
     {
+      "doi": "10.31234/osf.io/bz296_v1",
+      "title": "Not All Fakes Are Equally Ugly: The Anti-AI Bias in Aesthetic Judgment and the Role of Affect, Self-Relevance, and Authenticity",
+      "year": 2026,
+      "journal": "",
+      "type": "Preprint",
+      "authors": "Makowski, D., Neves, A., Cabbai, G., Corradi, G., VIOLA, M., & Sperduti, M.",
+      "is_preprint": true,
+      "keywords": [
+        "Aesthetics",
+        "Reality Beliefs",
+        "Episodic Memory"
+      ],
+      "summary": "Art loses value once it is attributed to AI. When 324 people rated genuine paintings presented as originals, human forgeries or AI-generated, forgeries were rated below originals on every dimension and AI-labelled works about twice as far below, the penalty falling most on meaningfulness. Six weeks later, after learning that every painting was a human original, the beauty penalty was gone: participants had forgotten the labels but still remembered what they had believed about each work.",
+      "pdf": null,
+      "citations": 0,
+      "featured": null,
+      "folder": "2026_NotAllFakesAre"
+    },
+    {
+      "doi": "10.31234/osf.io/hmve6_v1",
+      "title": "Ongoing thought varies around individualised defaults in an experiential state space across contexts and depressive symptoms",
+      "year": 2026,
+      "journal": "",
+      "type": "Preprint",
+      "authors": "Alonso, C. W., Panton, S., Makowski, D., Poerio, G., & Karapanagiotidis, T.",
+      "is_preprint": true,
+      "keywords": [
+        "Mind Wandering",
+        "Mental Health"
+      ],
+      "summary": "Experience sampling in the lab and in daily life revealed five main patterns of ongoing thought, forming a shared space in which each person's thoughts cluster around their own default position. Positive and negative stimuli pushed thought away from that default in systematic ways, and those shifts varied with depressive symptoms, which also predicted how intense and frequent negative intrusive thoughts were in daily life.",
+      "pdf": null,
+      "citations": 0,
+      "featured": null,
+      "folder": "2026_OngoingThoughtVariesAround"
+    },
+    {
+      "doi": "10.31234/52bdu_v1",
+      "title": "Open, Slow, Green and Inclusive Science: Adoption and Barriers to Research Practices Reforms in Europe",
+      "year": 2026,
+      "journal": "",
+      "type": "Preprint",
+      "authors": "Makowski, D., Ayache, J., Garnier-Allain, A., Kirsch, L., Sperduti, M., & Kovarski, K.",
+      "is_preprint": true,
+      "keywords": [
+        "Open Science"
+      ],
+      "summary": "A survey of 672 researchers working in Europe on four reform movements: open, slow, green, and ethical and inclusive science. Attitudes and practices fell on two nearly independent sides, an epistemic one (sharing outputs, reforming procedures such as preregistration) and a societal one (environmental and ethical concerns), with slow science bridging the two. Career stage shaped which reforms researchers practised more than how much they supported reform, and at every stage they asked for structural levers such as career recognition rather than more information.",
+      "pdf": null,
+      "citations": 0,
+      "featured": null,
+      "folder": "2026_OpenSlowGreenAnd"
+    },
+    {
       "doi": "10.31234/osf.io/5h62c_v1",
       "title": "The cogmod R Package: Easy-to-Use Bayesian Cognitive Models for Reaction Times, Choices and Subjective Ratings, with Applications to Computational Neuropsychology",
       "year": 2026,
@@ -94,6 +167,43 @@
       "citations": 0,
       "featured": "publications/2026_cogmod/featured.png",
       "folder": "2026_cogmod"
+    },
+    {
+      "doi": "10.31234/osf.io/wvds8_v1",
+      "title": "The Deepfake Discount: Believing Erotic Images Are AI-Generated Reduces Affective Responses",
+      "year": 2026,
+      "journal": "",
+      "type": "Preprint",
+      "authors": "Neves, A., VIOLA, M., Sperduti, M., Corradi, G., Olivera-LaRosa, A., Ansani, A., Marini, M., & Makowski, D.",
+      "is_preprint": true,
+      "keywords": [
+        "Reality Beliefs",
+        "Fiction"
+      ],
+      "summary": "Does believing an image is AI-generated change how it makes us feel? In two studies (N = 705 and 261), real erotic photographs randomly labelled as AI-generated were rated as slightly less arousing, an effect driven mostly by men. The label mattered only when participants believed it: the gap appeared when their beliefs matched the label and reversed when they did not, making this anti-AI bias a matter of belief in authenticity rather than a reaction to the label itself.",
+      "pdf": null,
+      "citations": 0,
+      "featured": null,
+      "folder": "2026_TheDeepfakeDiscountBelieving"
+    },
+    {
+      "doi": "10.1177/10731911261512811",
+      "title": "The MINT Scale: A Fresh Validation of the Multimodal Interoception Questionnaire and Comparison to the MAIA, BPQ and IAS",
+      "year": 2026,
+      "journal": "Assessment",
+      "type": "Journal Article",
+      "authors": "Makowski, D., Neves, A., Benn, E., Bennett, M., & Poerio, G.",
+      "is_preprint": false,
+      "keywords": [
+        "Interoception",
+        "Psychometrics"
+      ],
+      "summary": "Existing interoception questionnaires disagree with one another about what they measure. The Multimodal Interoception Questionnaire (Mint) was built from a modality-by-context item pool and reduced by psychometric network analysis across two samples (N=559 and N=737), yielding 33 items in three metaclusters and 11 facets. It outperformed the MAIA-2, BPQ and IAS at predicting alexithymia, ADHD, autism and somatic symptom clusters.",
+      "pdf": "publications/2026_Mint/2026_Mint.pdf",
+      "citations": 0,
+      "featured": "publications/2026_Mint/featured.jpg",
+      "folder": "2026_Mint",
+      "spotify": "https://open.spotify.com/episode/3W5gt2NjZFnEjmr1QhtSMo"
     },
     {
       "doi": "10.31234/osf.io/kdcxa_v2",
@@ -151,7 +261,7 @@
         "Computational Models",
         "Attention"
       ],
-      "citations": 0,
+      "citations": 2,
       "summary": "Perceptual disfluency — degrading a stimulus so that it is harder to take in — is normally summarised as a change in mean response time. This paper analyses the whole response time distribution instead, where a shift in the bulk and a change in the tail are separable and can offset one another in the mean."
     },
     {
@@ -187,7 +297,7 @@
       "keywords": [
         "Misinformation"
       ],
-      "citations": 5,
+      "citations": 6,
       "summary": "A realist systematic review of 35 studies covering eight kinds of intervention against COVID-19 misinformation. Game-type interventions come out best on the combination of impact and scalability, and nothing works well enough on its own — so the recommendation is packages of interventions tailored to context rather than a single fix."
     },
     {
@@ -205,7 +315,7 @@
         "Aesthetics",
         "Bayesian Statistics"
       ],
-      "citations": 0,
+      "citations": 1,
       "featured": "publications/2025_Choco/featured.jpg",
       "folder": "2025_Choco",
       "summary": "Rating scales whose two ends mean opposite choices produce bimodal data that ordinary models fit badly. CHOCO models them as a mixture of two Beta distributions, estimating the choice and the confidence behind it separately. Applied to judgments of whether faces were real or AI-generated, attractive faces were more likely to be called real, particularly by male participants.",
@@ -226,7 +336,7 @@
         "Psychometrics",
         "Mental Health"
       ],
-      "citations": 0,
+      "citations": 1,
       "summary": "The PHQ-4 screens depression and anxiety in four items, and its coarse response scale makes it blunt below clinical thresholds. Adding one option — \"once or twice\", between \"not at all\" and \"several days\" — was used heavily by participants and, across a pilot (N=485) and a validation study (N=836), improved sensitivity to subclinical variation at essentially no cost.",
       "github": "https://github.com/DominiqueMakowski/PHQ4R"
     },
@@ -246,7 +356,7 @@
         "Software Development",
         "Statistical Methods"
       ],
-      "citations": 40,
+      "citations": 48,
       "summary": "modelbased is the easystats package for the step after fitting: estimated marginal means, marginal effects, contrasts and model predictions, for any supported model, so that what a model implies can be read off directly rather than reconstructed from its coefficients."
     },
     {
@@ -270,24 +380,6 @@
       "summary": "SequentialSamplingModels.jl brings the standard evidence-accumulation models of choice and response time — the drift diffusion model and its relatives — into Julia, with one interface for simulating from them and evaluating their likelihoods."
     },
     {
-      "doi": "10.31234/osf.io/8qrht_v1",
-      "title": "The Mint Scale: A Fresh Validation of the Multimodal Interoception Questionnaire and Comparison to the MAIA, BPQ and IAS",
-      "year": 2025,
-      "journal": "",
-      "type": "Preprint",
-      "authors": "Makowski, D., Neves, A., Benn, E. L., Bennett, M., & Poerio, G.",
-      "is_preprint": true,
-      "pdf": null,
-      "keywords": [
-        "Interoception",
-        "Psychometrics"
-      ],
-      "citations": 0,
-      "featured": null,
-      "folder": "2025_Mint",
-      "summary": "Existing interoception questionnaires disagree with one another about what they measure. The Multimodal Interoception Questionnaire (Mint) was built from a modality-by-context item pool and reduced by psychometric network analysis across two samples (N=559 and N=737), yielding 33 items in three metaclusters and 11 facets. It outperformed the MAIA-2, BPQ and IAS at predicting alexithymia, ADHD, autism and somatic symptom clusters."
-    },
-    {
       "doi": "10.1016/j.actpsy.2024.104670",
       "title": "Too beautiful to be fake: Attractive faces are less likely to be judged as artificially generated",
       "year": 2025,
@@ -300,7 +392,7 @@
         "Aesthetics",
         "Reality Beliefs"
       ],
-      "citations": 8,
+      "citations": 9,
       "featured": "publications/2025_TooBeautifulToBeFake/featured.jpg",
       "folder": "2025_TooBeautifulToBeFake",
       "summary": "As AI-generated faces become indistinguishable from photographs, what people fall back on to judge reality starts to matter. Attractive faces were less likely to be judged as artificially generated: beauty reads as authenticity.",
@@ -321,7 +413,7 @@
         "Signal Processing",
         "Statistical Methods"
       ],
-      "citations": 9,
+      "citations": 11,
       "featured": "publications/2025_WhichHeartRateVariability/featured.jpg",
       "folder": "2025_WhichHeartRateVariability",
       "summary": "There are dozens of HRV indices and many of them measure much the same thing. Consensus clustering of 89 indices across 635 resting ECG recordings from two samples produced 21 robust clusters, and from those a recommended set of 13 indices for short resting-state recordings — enough to cover the space without reporting the same quantity six times."
@@ -357,7 +449,7 @@
         "Software Development",
         "Open Science"
       ],
-      "citations": 42,
+      "citations": 47,
       "featured": null,
       "folder": "2024_CheckYourOutliers",
       "summary": "Outliers are usually removed on a rule of thumb and rarely reported. This tutorial sets out what an outlier actually is, which detection method suits which design, and how to run and document the whole procedure in R with easystats."
@@ -451,7 +543,7 @@
         "Personality",
         "Psychometrics"
       ],
-      "citations": 12,
+      "citations": 14,
       "featured": "publications/2023_NovelVisualIllusionParadigm/featured.jpg",
       "folder": "2023_NovelVisualIllusionParadigm",
       "summary": "Ten classic illusions, generated parametrically and embedded in a perceptual discrimination task, given to 250 people. Sensitivity to one illusion predicts sensitivity to the others — evidence for a general factor, labelled Factor i — which relates positively to Agreeableness and Honesty-Humility and negatively to Psychoticism, Antagonism, Disinhibition and Negative Affect.",
@@ -470,7 +562,7 @@
         "Aesthetics",
         "Urban Environment"
       ],
-      "citations": 2,
+      "citations": 3,
       "featured": null,
       "folder": "2023_AttenuatingSubjectiveCrowding",
       "summary": "How crowded a place feels is not simply how many people are in it. This online study crosses environment type with crowd density to ask whether a more beautiful environment makes the same crowd feel less crowded."
@@ -542,7 +634,7 @@
         "Signal Processing",
         "Psychophysiology"
       ],
-      "citations": 238,
+      "citations": 260,
       "featured": "publications/2022_BrainEntropyFractalDimensions/featured.jpg",
       "folder": "2022_BrainEntropyFractalDimensions",
       "summary": "Complexity measures — entropy, fractal dimension, predictability — are increasingly applied to EEG, and their names hide what they actually compute. This review explains them in plain terms, sorts them into measures of predictability and of regularity, and synthesises what they have shown across consciousness research, mood and anxiety disorders, schizophrenia, neurodevelopmental and neurodegenerative conditions, and the lifespan."
@@ -560,7 +652,7 @@
         "Software Development",
         "Statistical Methods"
       ],
-      "citations": 51,
+      "citations": 56,
       "featured": "publications/2022_Datawizard/featured.jpg",
       "folder": "2022_Datawizard",
       "summary": "datawizard is the data-preparation layer under easystats: selecting, reshaping, recoding, standardising, centring, winsorising and describing, under one grammar and with essentially no dependencies."
@@ -578,7 +670,7 @@
         "Time Perception",
         "Fiction"
       ],
-      "citations": 10,
+      "citations": 11,
       "featured": "publications/2022_MovieEditingInfluencesSpectators/featured.jpg",
       "folder": "2022_MovieEditingInfluencesSpectators",
       "summary": "Editing is how a film handles time, and it turns out to change how long a scene feels. Across an online study and a pre-registered replication, scenes with continuous editing were judged longer than scenes with action-discontinuity editing, which were in turn judged longer than scenes with no editing at all."
@@ -597,7 +689,7 @@
         "Signal Processing",
         "Psychophysiology"
       ],
-      "citations": 5,
+      "citations": 6,
       "featured": "publications/2022_TheStructureOfChaos/featured.jpg",
       "folder": "2022_TheStructureOfChaos",
       "summary": "There are well over a hundred complexity indices in circulation and almost no empirical comparison between them. This paper computes 112 of them on signals varying in noise, length and frequency content, maps how they relate, and recommends 12 that between them carry 86% of the variance of the whole set."
@@ -615,7 +707,7 @@
         "Visual Illusions",
         "Software Development"
       ],
-      "citations": 5,
+      "citations": 6,
       "featured": "publications/2021_Pyllusion/featured.png",
       "folder": "2021_Pyllusion",
       "summary": "Visual illusions have been central to perception research for a century and were still being made by hand, one image at a time. Pyllusion generates them parametrically instead — illusion strength becomes a number you set — so an illusion can serve as a proper experimental manipulation and the stimuli can be reproduced exactly."
@@ -633,7 +725,7 @@
         "Mind Wandering",
         "Episodic Memory"
       ],
-      "citations": 37,
+      "citations": 42,
       "featured": null,
       "folder": "2021_BoredDistractedAndForgetful",
       "summary": "Mind wandering and boredom are closely tied, and both look as though they should hurt memory. Measured in the same task and set against each other, mind wandering is the reliable predictor of what gets remembered — boredom adds almost nothing once it is accounted for."
@@ -652,7 +744,7 @@
         "Psychophysiology",
         "Signal Processing"
       ],
-      "citations": 385,
+      "citations": 419,
       "featured": "publications/2021_HeartRateVariabilityPsychology/featured.jpg",
       "folder": "2021_HeartRateVariabilityPsychology",
       "summary": "Heart rate variability is easy to record and hard to analyse well: the indices are many, the pipelines inconsistent, and the choices that matter rarely visible in a paper. This review explains the commonly used HRV indices and what each is good for, then walks through a full analysis step by step in NeuroKit2."
@@ -671,7 +763,7 @@
         "Episodic Memory",
         "Virtual Reality"
       ],
-      "citations": 7,
+      "citations": 10,
       "featured": "publications/2021_InMedioStatVirtus/featured.jpg",
       "folder": "2021_InMedioStatVirtus",
       "summary": "Mind wandering usually costs memory, but not in a straight line. In a virtual environment, memory for what happened was best at intermediate levels of mind wandering rather than at the lowest."
@@ -690,7 +782,7 @@
         "Psychophysiology",
         "Signal Processing"
       ],
-      "citations": 1274,
+      "citations": 1484,
       "featured": "publications/2021_Neurokit2/featured.jpg",
       "folder": "2021_Neurokit2",
       "summary": "NeuroKit2 is the lab's Python toolbox for neurophysiological signals — ECG, PPG, EDA, EMG, RSP and EEG — taking each from a raw recording to cleaned features through the same interface. It is the most widely used piece of software the lab has produced."
@@ -708,7 +800,7 @@
         "Software Development",
         "Statistical Methods"
       ],
-      "citations": 5462,
+      "citations": 6158,
       "featured": "publications/2021_Performance/featured.jpg",
       "folder": "2021_Performance",
       "summary": "performance is the easystats package for asking whether a model is any good: R², ICC, overdispersion, collinearity, outliers and residual normality, plus model comparison. **check_model()** runs the diagnostics that apply and draws them, rather than leaving the analyst to remember which ones those are."
@@ -726,7 +818,7 @@
         "Software Development",
         "Statistical Methods"
       ],
-      "citations": 118,
+      "citations": 130,
       "featured": "publications/2021_See/featured.jpg",
       "folder": "2021_See",
       "summary": "see is the plotting half of easystats: it takes what the other packages return — model checks, effect sizes, posteriors, correlation matrices, cluster solutions — and draws it, so that a diagnostic is looked at rather than read off a table."
@@ -745,7 +837,7 @@
         "Psychometrics",
         "Personality"
       ],
-      "citations": 15,
+      "citations": 16,
       "featured": "publications/2021_TheStructureOfDeception/featured.jpg",
       "folder": "2021_TheStructureOfDeception",
       "summary": "Lying is usually studied as something to be detected. This paper turns it around and measures it as a disposition, validating the Lying Profile Questionnaire — how much, how well and why a person lies — as a way of describing the structure of everyday deception."
@@ -781,7 +873,7 @@
         "Software Development",
         "Statistical Methods"
       ],
-      "citations": 1988,
+      "citations": 2233,
       "featured": "publications/2020_Effectsize/featured.jpg",
       "folder": "2020_Effectsize",
       "summary": "effectsize computes and converts effect size indices — Cohen's d, Hedges' g, eta-squared, odds ratios and the rest — and standardises model parameters, with interpretation rules attached so that a number does not have to be looked up in a textbook before it can be read."
@@ -799,7 +891,7 @@
         "Software Development",
         "Statistical Methods"
       ],
-      "citations": 467,
+      "citations": 515,
       "featured": "publications/2020_Parameters/featured.jpg",
       "folder": "2020_Parameters",
       "summary": "The parameters R package extracts what a model actually estimated — coefficients, standard errors, intervals, p-values — out of any of the dozens of model classes in R and into one tidy frame, along with the bootstrapping, standardisation and dimensionality-reduction usually needed next."
@@ -817,7 +909,7 @@
         "Software Development",
         "Statistical Methods"
       ],
-      "citations": 411,
+      "citations": 430,
       "featured": "publications/2020_Correlation/featured.jpg",
       "folder": "2020_Correlation",
       "summary": "The correlation R package covers the whole family through one function — Pearson, Spearman, Kendall, biserial, polychoric, tetrachoric, partial and Bayesian — choosing the method that suits the variables it is given, and returning matrices that are ready to plot or report."
@@ -856,7 +948,7 @@
         "Episodic Memory",
         "Virtual Reality"
       ],
-      "citations": 16,
+      "citations": 19,
       "featured": "publications/2020_MindfulnessProspectiveMemory/featured.jpg",
       "folder": "2020_MindfulnessProspectiveMemory",
       "summary": "Prospective memory is remembering to do something later, and it is what mind wandering is most likely to cost. This virtual-reality study separates state from dispositional mindfulness and asks which of the two predicts remembering an intention in a realistic environment."
@@ -875,7 +967,7 @@
         "Bayesian Statistics",
         "Statistical Methods"
       ],
-      "citations": 1345,
+      "citations": 1461,
       "featured": "publications/2019_Bayestestr/featured.jpg",
       "folder": "2019_Bayestestr",
       "summary": "bayestestR describes what a Bayesian posterior actually implies about an effect: credible intervals, the probability of direction, ROPE-based decisions and Bayes factors, under one vocabulary. It is the easystats package for saying whether an effect exists, how large it is, and whether the size matters."
@@ -893,7 +985,7 @@
         "Mindfulness",
         "Attention"
       ],
-      "citations": 24,
+      "citations": 27,
       "featured": "publications/2019_DispositionalMindfulness/featured.jpg",
       "folder": "2019_DispositionalMindfulness",
       "summary": "In the emotional attentional blink, an emotionally charged distractor makes the next target hard to see at all. People higher in dispositional mindfulness showed a smaller blink, suggesting trait mindfulness buffers the attentional cost of emotional distraction."
@@ -911,7 +1003,7 @@
         "Bayesian Statistics",
         "Statistical Methods"
       ],
-      "citations": 841,
+      "citations": 938,
       "featured": "publications/2019_IndicesOfEffectExistence/featured.jpg",
       "folder": "2019_IndicesOfEffectExistence",
       "summary": "There are several ways to say a Bayesian effect \"exists\" — the probability of direction, ROPE coverage, Bayes factors, MAP-based p-values — and they do not always agree. This paper compares them on simulated data, sets out which to report, and maps each onto the frequentist p-value researchers are arriving from."
@@ -929,7 +1021,7 @@
         "Software Development",
         "Statistical Methods"
       ],
-      "citations": 125,
+      "citations": 133,
       "featured": "publications/2019_Insight/featured.jpg",
       "folder": "2019_Insight",
       "summary": "insight is the package the rest of easystats stands on: one interface for getting information out of a fitted model — its predictors, random effects, priors, formula — whatever package produced it. It exists because every model class in R exposes its internals differently."
@@ -988,7 +1080,7 @@
         "Statistical Methods",
         "Open Science"
       ],
-      "citations": 351,
+      "citations": 367,
       "featured": "publications/2018_Psycho/featured.jpg",
       "folder": "2018_Psycho",
       "summary": "The psycho R package turns the output of common statistical models into sentences that can go straight into a manuscript, with the APA-formatted numbers already in place. It is the direct ancestor of the easystats suite that replaced it."
@@ -1006,7 +1098,7 @@
         "Virtual Reality",
         "Episodic Memory"
       ],
-      "citations": 112,
+      "citations": 122,
       "featured": "publications/2017_BeingThereAndRemembering/featured.jpg",
       "folder": "2017_BeingThereAndRemembering",
       "summary": "The sense of \"being there\" in a virtual environment — presence — is usually treated as a measure of how convincing the simulation is. Here it predicts memory: the stronger the presence during an episode, the better it was later remembered."
@@ -1023,7 +1115,7 @@
       "keywords": [
         "History of Psychology"
       ],
-      "citations": 1,
+      "citations": 3,
       "featured": "publications/2017_CentenaireRibotPremierePartie/featured.jpg",
       "folder": "2017_CentenaireRibotPremierePartie",
       "summary": "The first of two papers marking the centenary of Théodule Ribot's death, following how the founder of modern French psychology first reached print with the Parisian publisher Ladrange. It covers the 1870 book on English psychology whose introduction reads as the founding manifesto of the new French psychology, and the 1873 doctoral thesis on psychological heredity that already holds much of what came later."
@@ -1060,7 +1152,7 @@
         "Attention",
         "Episodic Memory"
       ],
-      "citations": 8,
+      "citations": 9,
       "featured": "publications/2017_InteractionBetweenAttentionalSystems/featured.jpg",
       "folder": "2017_InteractionBetweenAttentionalSystems",
       "summary": "What becomes of a memory formed while attention is busy resolving a conflict. The study measures the cost of attentional conflict at encoding on how information is bound together into a single episode."
@@ -1078,7 +1170,7 @@
         "Mindfulness",
         "Aging"
       ],
-      "citations": 14,
+      "citations": 15,
       "featured": "publications/2017_MeditationAndSuccessfulAging/featured.jpg",
       "folder": "2017_MeditationAndSuccessfulAging",
       "summary": "A review of whether meditative practice can counteract age-related cognitive decline, and of what the evidence does and does not support once \"successful aging\" is treated as something that can be trained."
@@ -1096,7 +1188,7 @@
         "Software Development",
         "Open Science"
       ],
-      "citations": 20,
+      "citations": 23,
       "featured": "publications/2017_Neuropsydia/featured.jpg",
       "folder": "2017_Neuropsydia",
       "summary": "Neuropsydia.py is a Python module for building experiments, cognitive tasks and questionnaires. It is written for researchers rather than programmers: the recurring pieces of a psychology task — instructions, scales, response collection, timing — are single calls rather than a graphics stack to configure."
@@ -1115,7 +1207,7 @@
         "Attention",
         "Fiction"
       ],
-      "citations": 60,
+      "citations": 64,
       "featured": "publications/2017_ExecutiveFunctionsEmotionRegulation/featured.png",
       "folder": "2017_ExecutiveFunctionsEmotionRegulation",
       "summary": "Deliberate emotion regulation is known to draw on executive function. This study asks whether implicit regulation — reappraisal a person never decides to perform — does the same, and which executive components it recruits."
@@ -1154,7 +1246,7 @@
         "Reality Beliefs",
         "Self-Reference"
       ],
-      "citations": 29,
+      "citations": 30,
       "featured": "publications/2016_TheParadoxOfFiction/featured.jpg",
       "folder": "2016_TheParadoxOfFiction",
       "summary": "People are moved by events they know never happened. This study varies whether the same material is taken to be real or fictional, and finds the emotional response modulated by how self-relevant the scenario is rather than by its reality status alone."
@@ -1173,7 +1265,7 @@
         "Aging",
         "Attention"
       ],
-      "citations": 30,
+      "citations": 31,
       "featured": "publications/2016_LongTermMeditationExecutive/featured.jpg",
       "folder": "2016_LongTermMeditationExecutive",
       "summary": "A cross-sectional comparison of long-term meditators and non-meditators across the adult lifespan, testing whether sustained practice buffers the age-related decline of attention. The protective association was specific to the executive component rather than to attention in general."
@@ -1191,7 +1283,7 @@
         "Emotion Regulation",
         "Aging"
       ],
-      "citations": 5,
+      "citations": 9,
       "featured": "publications/2015_EmotionRegulationAging/featured.jpg",
       "folder": "2015_EmotionRegulationAging",
       "summary": "Emotional wellbeing tends to hold up in later life even as the cognitive resources that emotion regulation is thought to depend on decline. This review works through that apparent paradox and what it implies for models treating regulation as a single, effortful capacity."
