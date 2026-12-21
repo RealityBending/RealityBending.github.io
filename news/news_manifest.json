@@ -2,7 +2,7 @@
   "categories": [
     {
       "name": "Research",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Thoughts",
@@ -26,6 +26,27 @@
     }
   ],
   "posts": [
+    {
+      "slug": "2026-mint-questionnaire",
+      "title": "The MINT: a fresh questionnaire for interoception",
+      "subtitle": "33 items, seven bodily systems, explicit contexts, and a head-to-head comparison with the MAIA, BPQ and IAS.",
+      "date": "2026-12-21",
+      "summary": "Our Multimodal Interoception Questionnaire (MINT) is now published in Assessment. Here is why we built it, what it measures, and how it compares to the MAIA, BPQ and IAS.",
+      "authors": [
+        {
+          "name": "Dominique Makowski",
+          "folder": "dominique-makowski",
+          "avatar": "people/dominique-makowski/avatar.jpg"
+        }
+      ],
+      "category": "Research",
+      "featured": false,
+      "image": "news/2026-mint-questionnaire/featured.jpg",
+      "file": "news/2026-mint-questionnaire/post.json",
+      "base": "news/2026-mint-questionnaire/",
+      "words": 591,
+      "minutes": 3
+    },
     {
       "slug": "2026-bna-festive-symposium",
       "title": "When Reality Bends: Closing the BNA Festive Symposium",
