@@ -595,18 +595,18 @@
                                 <h3>Collaboration Network</h3>
                                 <p>
                                     The Reality Bending Lab is a highly collaborative environment, with many friends and colleagues from all
-                                    over the world involved in various projects.
+                                    over the world. Here are the people Dominique has written papers with.
                                 </p>
                             </div>
-                            <div class="people-collaborations__layout">
-                                <div class="people-collaborations__canvas">
-                                    <div
-                                        id="collaboration-network"
-                                        class="collaboration-network"
-                                        aria-label="Full collaboration network graph"
-                                    ></div>
-                                </div>
+                            <!-- drawn by collaborations/network.js from the data of the full network page -->
+                            <div class="collaboration-network" id="collaboration-network">
+                                <svg role="img" aria-label="Network of Dominique Makowski's co-authors"></svg>
                             </div>
+                            <p class="collaboration-network__caption" id="collaboration-network-caption"></p>
+                            <ul class="collaboration-network__legend" id="collaboration-network-legend"></ul>
+                            <p class="collaboration-network__more">
+                                <a href="https://dominiquemakowski.com/coauthors/">Explore the full network →</a>
+                            </p>
                         </div>
                         <div class="people-collaborations__section" id="close-collaborators-section" hidden>
                             <div class="people-collaborations__section-header">
@@ -1094,6 +1094,7 @@
         <script type="module" src="people/people.js"></script>
         <script type="module" src="research/research.js"></script>
         <script type="module" src="news/news.js"></script>
+        <script type="module" src="collaborations/network.js"></script>
         <script type="module" src="collaborations/collaborations.js"></script>
         <script type="module" src="memories/memories.js"></script>
         <script type="module" src="publications/publications.js"></script>

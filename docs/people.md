@@ -1,6 +1,6 @@
 # The People section
 
-The roster, the Alumni band, the open-seat node, and the Memories tab's shareable photographs.
+The roster, the Alumni band, the open-seat node, the Collaborations tab's network, and the Memories tab's shareable photographs.
 
 ## The Alumni band opens on a height, and that costs two boxes
 
@@ -101,6 +101,30 @@ Seven things:
 
 `llms.txt` deliberately does not list them. A photograph has no text for a
 crawler that only reads, and 32 more lines would dilute the ones that do.
+
+## The collaboration network holds no data of its own
+
+`collaborations/network.js` + `css/09-collaborations.css`. The lists under it,
+Close Collaborators and Consultants, are a separate thing: `collaborations.js`,
+from `collaborations_manifest.json`, written by hand.
+
+- **The data is fetched from `https://dominiquemakowski.com/coauthors/`**, the
+  page of the `DominiqueMakowski/coauthors` repository, which builds it from the
+  CV's `publications.bib` and OpenAlex. Rebuild and push that repository and the
+  network here follows. A wrong name is corrected in the `.bib`, a wrong place in
+  that repository, never here.
+- **It shows Dominique's co-authors, not the lab's**, which is why the
+  introduction says so. The people around them, the search, the zoom and the list
+  of papers are on the full page, one link below the figure.
+- **It is the drawing at the bottom of `https://dominiquemakowski.com/`**, in this
+  site's type and colours. The code is copied rather than shared, so that neither
+  site breaks when the other is edited; carry a change across by hand.
+- **Dots follow the h-index, except Dominique's**, which is set to the size of the
+  largest.
+- **If the data does not load, or changes format, the figure, its caption and its
+  legend are hidden** and the link stays. The console says why.
+- **There is no zoom on purpose.** The version before this one took the mouse
+  wheel, which stopped a reader scrolling past it.
 
 ## An empty level in the roster is an open seat, not a missing row
 

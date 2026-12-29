@@ -1046,10 +1046,5 @@
     .research-tab-btn {
         white-space: nowrap;
     }
-
-    .collaboration-network {
-        aspect-ratio: 1 / 1.06;
-        min-height: 24rem;
-    }
 }
 
