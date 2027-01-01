@@ -545,6 +545,66 @@
       "people_names": []
     },
     {
+      "file": "memories/img/2022_Bali_FlightHome.jpg",
+      "filename": "2022_Bali_FlightHome.jpg",
+      "slug": "2022-bali-flighthome",
+      "title": "Flying Home from Bali",
+      "caption": "On our way back from Bali, tired after the Reality Bending Lab retreat",
+      "year": 2022,
+      "month": 12,
+      "people": [
+        "anshu-te",
+        "ziliang-ngoi",
+        "stephanie-kirk",
+        "dominique-makowski"
+      ],
+      "tags": [],
+      "people_names": [
+        "An-Shu Te",
+        "Zi Liang Ngoi",
+        "Stephanie Kirk",
+        "Dominique Makowski"
+      ]
+    },
+    {
+      "file": "memories/img/2022_Bali_Retreat.jpg",
+      "filename": "2022_Bali_Retreat.jpg",
+      "slug": "2022-bali-retreat",
+      "title": "Lab Retreat in Bali",
+      "caption": "Reality Bending Lab retreat in Bali, just before take-off",
+      "year": 2022,
+      "month": 12,
+      "people": [
+        "dominique-makowski",
+        "nestor",
+        "ziliang-ngoi"
+      ],
+      "tags": [],
+      "people_names": [
+        "Dominique Makowski",
+        "Nestor",
+        "Zi Liang Ngoi"
+      ]
+    },
+    {
+      "file": "memories/img/2022_NTU_Office.jpg",
+      "filename": "2022_NTU_Office.jpg",
+      "slug": "2022-ntu-office",
+      "title": "The End of an Era",
+      "caption": "The end of an era in the wildest office room NTU has known",
+      "year": 2022,
+      "month": 12,
+      "people": [
+        "dominique-makowski",
+        "nestor"
+      ],
+      "tags": [],
+      "people_names": [
+        "Dominique Makowski",
+        "Nestor"
+      ]
+    },
+    {
       "file": "memories/img/2022_doman_ohbm.jpg",
       "filename": "2022_doman_ohbm.jpg",
       "title": "Doman Ohbm",
@@ -560,6 +620,30 @@
       "people_names": [
         "An-Shu Te",
         "Dominique Makowski"
+      ]
+    },
+    {
+      "file": "memories/img/2022_EmeraldHill.jpg",
+      "filename": "2022_EmeraldHill.jpg",
+      "slug": "2022-emeraldhill",
+      "title": "Drinks on Emerald Hill",
+      "caption": "At a bar on Emerald Hill Road in Singapore",
+      "year": 2022,
+      "month": 1,
+      "people": [
+        "dominique-makowski",
+        "stephanie-kirk",
+        "ziliang-ngoi",
+        "panos-mavros",
+        "anshu-te"
+      ],
+      "tags": [],
+      "people_names": [
+        "Dominique Makowski",
+        "Stephanie Kirk",
+        "Zi Liang Ngoi",
+        "Panos Mavros",
+        "An-Shu Te"
       ]
     },
     {
